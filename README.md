@@ -1,16 +1,16 @@
 # CS 255 - System-Analysis-and-Design
 
 Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
--
+-  The DriverPass project was about a system for a company that wanted to help people prepare for their driver's license tests. The client was DriverPass and they wanted an online system where students could schedule driving lessons, take practice tests, access study materials, and track their progress. The system also needed to allow employees and administrators to manage student accounts, schedules, and driving lesson information. 
 
 What did you do particularly well?
--
+-  I believe I did good in understanding what the client wanted and breaking those needs down into a system design that made sense. I was able to identify the main features the system was needing and organize them into diagrams and documents. I also did well in explaining the technical parts of the design in a way that someone without any technical background could understand what the system was for and what was required to be done to make the idea come into existence. 
 
 If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
--
+-  If I could go back and revise any of my work, I would spend more time improving my UML diagrams and making sure all the details were included. I would also look more closely at how the different users interact with the system and making sure every process was clearly explained. I believe adding more detail could definitely make the design easier for developers to understand and follow when building the actual system. 
 
 How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
--
+-  I interpreted the user's needs by looking at what DriverPass was wanting the system to accomplish and what problems it was trying to solve. I included features such as online scheduling, practice tests, student accounts, and employee management. I also considered that students needed a system that was easy to utilize without having much technical knowledge. It is important to consider the user's needs since the system is being built for them and if the system does not meet their expectations or it is to difficult to use, it will not be successful, even if the technology works correctly. 
 
 How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
--
+-  When designing software, I would start by understanding what the client's needs are and asking any questions I may have to ensure I have a clear idea of what they want. Then, I would identify the system requirements and utilize tools such as UML diagrams, use cases, and process models to organize how the system should work. I would also communicate with the client throughout the process to make sure the design is heading in the right direction and are meeting their expectations. In the future, I would spend more time reviewing requirements, gettting feedcback, and testing ideas vbefore moding forwared. I beleive planning and communication are two of the most important parts of designing a successful system. 
